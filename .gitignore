@@ -1,0 +1,6 @@
+node/node_modules/
+node/npm-debug.log*
+.env
+.DS_Store
+.vscode/
+.idea/
